@@ -1,13 +1,264 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+
+    <title>Booking - MomentCapture Studio</title>
+
+    <!-- Menghubungkan file CSS -->
     <link rel="stylesheet" href="../styles/global.css">
     <link rel="stylesheet" href="../styles/booking.css">
 </head>
-<body>
-    
+
+<body class="booking-page">
+
+    <!-- Banner halaman booking -->
+    <header class="booking-banner">
+
+        <p class="booking-badge">RESERVASI STUDIO</p>
+
+        <h1>Booking Sesi Foto</h1>
+
+        <p>
+            Rencanakan sesi pemotretan bersama MomentCapture Studio.
+            Pilih jadwal dan jenis foto yang sesuai dengan kebutuhanmu.
+        </p>
+
+    </header>
+
+    <!-- Konten utama halaman booking -->
+    <main class="booking-main" id="top">
+
+        <!-- Jadwal sesi foto -->
+        <section class="booking-block">
+
+            <h2 class="booking-subheading">Jadwal Sesi Foto</h2>
+
+            <p>
+                Berikut adalah contoh jadwal pemotretan yang tersedia
+                di MomentCapture Studio. Studio buka setiap Selasa
+                sampai Minggu, pukul 09.00 sampai 18.00 WIB.
+            </p>
+
+            <table class="booking-table">
+
+                <caption>Jadwal Pemotretan MomentCapture Studio</caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">Hari</th>
+                        <th scope="col">Waktu</th>
+                        <th scope="col">Jenis Sesi Foto</th>
+                        <th scope="col">Durasi</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <th scope="row">Selasa</th>
+                        <td>09.00 - 10.00</td>
+                        <td>Pas Foto</td>
+                        <td>1 Jam</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Rabu</th>
+                        <td>10.00 - 11.30</td>
+                        <td>Foto Keluarga</td>
+                        <td>1,5 Jam</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Kamis</th>
+                        <td>13.00 - 14.30</td>
+                        <td>Foto Wisuda</td>
+                        <td>1,5 Jam</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Jumat</th>
+                        <td>09.00 - 11.00</td>
+                        <td>Foto Produk</td>
+                        <td>2 Jam</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Sabtu</th>
+                        <td>13.00 - 15.00</td>
+                        <td>Pre-Wedding / Maternity</td>
+                        <td>2 Jam</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Minggu</th>
+                        <td>10.00 - 11.00</td>
+                        <td>Self-Photo Studio</td>
+                        <td>1 Jam</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+            <p class="booking-note">
+                Jadwal di atas merupakan contoh slot pemotretan.
+                Ketersediaan jadwal akan dikonfirmasi kembali oleh studio.
+            </p>
+
+        </section>
+
+        <!-- Formulir booking -->
+        <section class="booking-block">
+
+            <h2 class="booking-subheading">Form Booking</h2>
+
+            <p>
+                Silakan isi formulir berikut untuk mengajukan
+                reservasi sesi foto.
+            </p>
+
+            <form action="#" method="POST" class="booking-form">
+
+                <!-- Nama pelanggan -->
+                <div class="form-group">
+
+                    <label for="customer-name">Nama Lengkap</label>
+
+                    <input
+                        type="text"
+                        id="customer-name"
+                        name="customer-name"
+                        placeholder="Masukkan nama lengkap"
+                        required
+                    >
+
+                </div>
+
+                <!-- Email pelanggan -->
+                <div class="form-group">
+
+                    <label for="customer-email">Email</label>
+
+                    <input
+                        type="email"
+                        id="customer-email"
+                        name="customer-email"
+                        placeholder="Masukkan alamat email"
+                        required
+                    >
+
+                </div>
+
+                <!-- Nomor telepon -->
+                <div class="form-group">
+
+                    <label for="customer-phone">Nomor Telepon</label>
+
+                    <input
+                        type="text"
+                        id="customer-phone"
+                        name="customer-phone"
+                        placeholder="Masukkan nomor telepon"
+                        required
+                    >
+
+                </div>
+
+                <!-- Jenis sesi foto -->
+                <div class="form-group">
+
+                    <label for="session-type">Jenis Sesi Foto</label>
+
+                    <input
+                        type="text"
+                        id="session-type"
+                        name="session-type"
+                        placeholder="Contoh: Foto Keluarga"
+                        required
+                    >
+
+                </div>
+
+                <!-- Tanggal pemotretan -->
+                <div class="form-group">
+
+                    <label for="booking-date">Tanggal Pemotretan</label>
+
+                    <input
+                        type="text"
+                        id="booking-date"
+                        name="booking-date"
+                        placeholder="Contoh: 05/12/2026"
+                        required
+                    >
+
+                </div>
+
+                <!-- Waktu pemotretan -->
+                <div class="form-group">
+
+                    <label for="booking-time">Waktu Pemotretan</label>
+
+                    <input
+                        type="text"
+                        id="booking-time"
+                        name="booking-time"
+                        placeholder="Contoh: 09.00"
+                        required
+                    >
+
+                </div>
+
+                <!-- Jumlah peserta -->
+                <div class="form-group">
+
+                    <label for="participant-count">Jumlah Peserta</label>
+
+                    <input
+                        type="text"
+                        id="participant-count"
+                        name="participant-count"
+                        placeholder="Masukkan jumlah peserta"
+                        required
+                    >
+
+                </div>
+
+                <!-- Catatan tambahan -->
+                <div class="form-group form-group-full">
+
+                    <label for="booking-notes">Catatan Tambahan</label>
+
+                    <textarea
+                        id="booking-notes"
+                        name="booking-notes"
+                        rows="4"
+                        placeholder="Tuliskan permintaan atau konsep foto yang diinginkan"
+                    ></textarea>
+
+                </div>
+
+                <!-- Tombol submit -->
+                <button type="submit" class="booking-submit">
+                    Kirim Booking
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- Tombol kembali ke atas -->
+    <a href="#top" class="back-to-top">Kembali ke Atas</a>
+
+    <!-- Footer website -->
+    <footer>
+        <p>&copy; 2026 MomentCapture Studio. Jl. ABCD No. 45, Pontianak.</p>
+    </footer>
+
 </body>
 </html>
