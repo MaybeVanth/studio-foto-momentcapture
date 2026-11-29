@@ -1,0 +1,246 @@
+
+/* Pengaturan dasar halaman */
+* {
+    box-sizing: border-box;
+}
+
+.backdrops-page {
+    margin: 0;
+    background-color: #f3f5f7;
+    color: #1f2933;
+    font-family: Arial, sans-serif;
+}
+
+/* Header halaman */
+.backdrops-banner {
+    position: relative;
+    margin-bottom: 35px;
+    padding: 45px;
+    border-bottom: 5px solid #7f5231;
+    background-color: #234963;
+    color: white;
+}
+
+.backdrops-badge {
+    margin-bottom: 10px;
+    color: #b6d2e7;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.backdrops-banner h1 {
+    margin: 0 0 15px;
+    font-size: 34px;
+}
+
+.backdrops-banner p:last-child {
+    max-width: 700px;
+    line-height: 1.7;
+}
+
+/* Konten utama */
+.backdrops-main {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 25px;
+}
+
+/* Bagian latar dan properti */
+.backdrops-section,
+.props-section {
+    margin-bottom: 40px;
+}
+
+.backdrops-subheading {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #306181;
+    font-size: 24px;
+}
+
+.backdrops-section > p,
+.props-section > p {
+    color: #52606d;
+    line-height: 1.7;
+}
+
+/* Grid pilihan latar */
+.backdrop-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 20px;
+}
+
+/* Kartu latar */
+.backdrop-card {
+    overflow: hidden;
+    border: 1px solid #d9e3eb;
+    border-radius: 10px;
+    background-color: white;
+    transition: 0.3s;
+}
+
+.backdrop-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(35, 73, 99, 0.15);
+}
+
+/* Warna pratinjau latar */
+.backdrop-color {
+    height: 150px;
+}
+
+.backdrop-white {
+    background-color: #f7f8f7;
+    border-bottom: 1px solid #d9e3eb;
+}
+
+.backdrop-blue {
+    background-color: #b6d2e7;
+}
+
+.backdrop-gray {
+    background-color: #aeb8c1;
+}
+
+.backdrop-brown {
+    background-color: #9a765e;
+}
+
+.backdrop-black {
+    background-color: #252a30;
+}
+
+.backdrop-cream {
+    background-color: #e7d9c6;
+}
+
+/* Isi kartu latar */
+.backdrop-content {
+    padding: 20px;
+}
+
+.backdrop-content h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #306181;
+}
+
+.backdrop-content p {
+    margin-bottom: 0;
+    color: #52606d;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Grid pilihan properti */
+.props-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 20px;
+}
+
+/* Kartu properti */
+.prop-card {
+    padding: 20px;
+    border: 1px solid #d9e3eb;
+    border-left: 5px solid #7f5231;
+    border-radius: 8px;
+    background-color: white;
+    transition: 0.3s;
+}
+
+.prop-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(35, 73, 99, 0.15);
+}
+
+.prop-card h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #306181;
+}
+
+.prop-card p {
+    color: #52606d;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Kategori properti */
+.prop-category {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 5px 10px;
+    border-radius: 15px;
+    background-color: #eaf2f8;
+    color: #234963;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Bagian informasi booking */
+.backdrops-info {
+    margin-top: 40px;
+    padding: 30px;
+    border-left: 5px solid #7f5231;
+    border-radius: 8px;
+    background-color: #eaf2f8;
+}
+
+.backdrops-info h2 {
+    margin-top: 0;
+    color: #234963;
+}
+
+.backdrops-info p {
+    color: #52606d;
+    line-height: 1.7;
+}
+
+/* Tombol booking */
+.booking-button {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 12px 25px;
+    border-radius: 5px;
+    background-color: #306181;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.booking-button:hover {
+    background-color: #234963;
+}
+
+/* Tombol kembali ke atas */
+.back-to-top {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    padding: 10px 15px;
+    border-radius: 20px;
+    background-color: #234963;
+    color: white;
+    font-size: 13px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.back-to-top:hover {
+    background-color: #306181;
+}
+
+/* Footer */
+.backdrops-page footer {
+    margin-top: 50px;
+    padding: 20px;
+    background-color: #234963;
+    color: white;
+    text-align: center;
+}
